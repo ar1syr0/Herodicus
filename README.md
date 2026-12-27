@@ -24,7 +24,7 @@ Offline-first, safety-gated first aid assistant built after my RAG & Agentic AI 
 
 ## Demo (Terminal + UI)
 
-![Herodicus terminal and Gradio UI answering a first-aid question](assets/herodicus-demo.png)
+![Herodicus terminal and Gradio UI answering a first-aid question](herodicus-demo.png)
 
 
 ---

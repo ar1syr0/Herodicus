@@ -37,8 +37,7 @@ Offline-first, safety-gated first aid assistant built after my RAG & Agentic AI 
 Project -  Herodicus/
 ├── README.md                  # Project overview, badges, architecture, links
 ├── requirements.txt           # Locked Python dependencies
-├── assets/
-│   └── herodicus-demo.png     # Combined terminal + UI screenshot
+├── herodicus-demo.png     # Combined terminal + UI screenshot
 ├── app.py                     # Local Gradio UI + schema patch + latency readout
 ├── data/
 │   ├── raw/                   # Local first-aid PDFs (gitignored)

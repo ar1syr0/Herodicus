@@ -1,6 +1,6 @@
 # Herodicus
 
-Offline-first, safety-gated first aid assistant built after my RAG & Agentic AI course—engineered to run locally on an **8GB (Unified RAM)**.
+Offline, safety-gated first aid assistant built after my RAG & Agentic AI course—engineered to run locally on an **8GB (Unified RAM)**.
 (Proof of Concept)
 
 ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white)

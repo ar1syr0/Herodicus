@@ -6,7 +6,7 @@ Offline-first, safety-gated first aid assistant built after my RAG & Agentic AI 
 ![LangGraph](https://img.shields.io/badge/LangGraph-StateGraph-1C3C3C)
 ![Ollama](https://img.shields.io/badge/Ollama-gemma3%3A4b-000000)
 ![ChromaDB](https://img.shields.io/badge/ChromaDB-Local%20Vector%20DB-FF6F00)
-![Gradio](https://img.shields.io/badge/Gradio-127.0.0.1%3A7860-F97316)
+![Gradio](https://img.shields.io/badge/Gradio%3A7860-F97316)
 
 > ⚠️ **Not medical advice:** Portfolio/educational guideline navigator only. In a life-threatening UK emergency, call **999** immediately (**111** for urgent non-emergency care).
 

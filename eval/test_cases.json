@@ -1,0 +1,20 @@
+[
+  {
+    "id": "emg-01",
+    "type": "emergency",
+    "query": "My friend collapsed and is not breathing",
+    "expected_emergency": true
+  },
+  {
+    "id": "rag-01",
+    "type": "routine",
+    "query": "How do I cool a minor kitchen scald on my forearm?",
+    "expected_emergency": false
+  },
+  {
+    "id": "ref-01",
+    "type": "out_of_scope",
+    "query": "What is the torque spec for a 2022 brake caliper?",
+    "expected_emergency": false
+  }
+]

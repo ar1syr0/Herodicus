@@ -93,7 +93,7 @@ Project -  Herodicus/
 
 ## Stack & Model Choices
 
-- ** Ollama + `gemma3:4b`** — Strong instruction following at ~3.3 GB without pushing an 8GB MacBook Air into heavy swap.  
+- ** Ollama + `gemma3:4b`** — Strong instruction following at ~3.3 GB without pushing an 8GB Machine into heavy swap.  
   ![Ollama](https://img.shields.io/badge/Ollama-Local-000000) ![gemma3:4b](https://img.shields.io/badge/LLM-gemma3%3A4b-4285F4)
 - ** `nomic-embed-text`** — Compact local embeddings (~274 MB) using `search_document:` and `search_query:` task prefixes.  
   ![Embeddings](https://img.shields.io/badge/Embeddings-nomic--embed--text-0EA5E9)

@@ -134,7 +134,7 @@ python app.py
 
 ---
 
-## 🔧 War Stories & Fixes
+## War Stories & Fixes
 
 - **Python 3.9 typing:** LangGraph's `get_type_hints()` rejects `str | None` at runtime—used `Optional[str]` in [`src/graph.py`](./src/graph.py).
 - **AES PDFs & `/tokenize` EOFs:** Installed `cryptography>=3.1`, stripped control chars, capped chunks to 1,200 chars, and added per-chunk fallback (`1,194/1,194` chunks indexed).
